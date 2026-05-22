@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>v-scroll demo</title>
+    <script type="importmap">
+      {
+        "imports": {
+          "$/": "/v-scroll/themes/default/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <main class="page_shell">
+      <section class="demo_panel" aria-labelledby="demo-title">
+        <div class="demo_header">
+          <p>Native Web Component</p>
+          <h1 id="demo-title">v-scroll</h1>
+        </div>
+
+        <v-scroll class="vibe_scroll" aria-label="虚拟滚动条演示">
+          <div class="vibe_list" id="vibe-list"></div>
+        </v-scroll>
+      </section>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
